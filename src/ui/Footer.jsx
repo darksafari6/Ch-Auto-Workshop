@@ -1,4 +1,0 @@
-import React from 'react';
-import {ArrowUpRight} from 'lucide-react';
-import {business} from '../site.config.js';
-export function Footer(){return <footer className="site-footer"><div className="footer-brand"><img src="/ch-auto-logo-exact.svg" alt="Chaudhry Auto Workshop" width="76" height="76"/><p>Sahiwal-built automotive care with a diagnostic-first mindset.</p></div><div><b>Explore</b><a href="/services/">Services</a><a href="/about/">About CH Auto</a><a href="/workshop/">Workshop</a><a href="/contact/">Contact</a></div><div><b>Contact</b><a href="tel:03016105452">0301-6105452</a><span>Sahiwal, Pakistan</span><small>{business.address || 'Exact address to be confirmed.'}</small></div><div><b>Start here</b><a className="footer-link" href="/contact/">Request a service <ArrowUpRight size={15}/></a></div><small className="copyright">© 2026 CH Auto Workshop · Sahiwal, Pakistan · BMW M4 3D model: SRT Performance • CC BY 4.0</small></footer>}
