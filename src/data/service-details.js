@@ -1,0 +1,10 @@
+export const serviceDetails={
+  'engine-diagnostics':{inspect:['Warning lights and stored fault codes','Relevant sensors and visible wiring','Symptoms, idle and running behaviour'],signs:['A warning light stays on','Rough idle or a change in performance','A fault that needs tracing before parts are replaced']},
+  'oil-change-maintenance':{inspect:['Engine oil and filter condition','Fluid levels and visible leaks','Routine maintenance needs'],signs:['A service is due','Oil or fluid levels need attention','Maintenance history is unclear']},
+  'brake-service':{inspect:['Brake pads and discs','Calipers and visible brake components','Brake feel and signs of wear'],signs:['Squealing or grinding under braking','Vibration or a change in pedal feel','The vehicle pulls while braking']},
+  'battery-starting':{inspect:['Battery condition and connections','Starting and charging-system behaviour','Visible terminals and wiring'],signs:['Slow cranking or difficult starts','Battery or charging warning light','Repeated starting trouble']},
+  'suspension-steering':{inspect:['Steering and suspension components','Visible wear, play and leaks','Ride quality and steering response'],signs:['Knocks over uneven roads','Uneven ride or steering feel','Vibration or unusual tyre wear']},
+  'engine-overhauling':{inspect:['Engine condition and reported symptoms','Visible wear and relevant diagnostic evidence','The scope of repair before work begins'],signs:['Persistent engine problems','Loss of performance or unusual noise','A deeper engine inspection has been recommended']},
+  'throttle-injectors':{inspect:['Throttle response and idle behaviour','Injector condition and relevant symptoms','Air and fuel system connections'],signs:['Uneven idle or hesitation','Slower throttle response','A change in running behaviour']},
+  'catalytic-converter':{inspect:['Exhaust condition and visible damage','Relevant diagnostic symptoms','Possible restrictions or leaks'],signs:['Exhaust warning or unusual smell','Loss of power with exhaust symptoms','Rattling or visible exhaust damage']},
+};
