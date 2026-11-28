@@ -1,11 +1,15 @@
+import '@fontsource/dm-sans/latin-400.css';
+import '@fontsource/dm-sans/latin-500.css';
+import '@fontsource/dm-sans/latin-600.css';
+import '@fontsource/dm-sans/latin-700.css';
+import '@fontsource/dm-sans/latin-800.css';
+import '@fontsource/ibm-plex-mono/latin-400.css';
+import '@fontsource/ibm-plex-mono/latin-500.css';
+import '@fontsource/ibm-plex-mono/latin-600.css';
 import React from 'react';
 import {createRoot} from 'react-dom/client';
 import {SiteRouter} from './site-pages.jsx';
-import './styles.css';
-import './experience.css';
-import './visual-polish.css';
-import './light-theme.css';
+import './ui/tokens.css';
+import './ui/system.css';
 
 createRoot(document.getElementById('root')).render(<SiteRouter/>);
-window.addEventListener('error',e=>console.warn('CH Auto client error:',e.error||e.message));
-window.addEventListener('unhandledrejection',e=>console.warn('CH Auto async error:',e.reason));
